@@ -1,0 +1,38 @@
+# Terraform local files
+.terraform/
+.terraform.lock.hcl
+
+# Terraform state files
+terraform.tfstate
+terraform.tfstate.*
+*.tfstate
+*.tfstate.*
+
+# Terraform plan files
+*.tfplan
+plan.out
+
+# Terraform variable files that may contain sensitive values
+*.tfvars
+*.tfvars.json
+
+# Private keys and certificates
+*.pem
+*.key
+*.crt
+*.p12
+
+# SSH files
+.ssh/
+
+# Ansible retry files
+*.retry
+
+# macOS files
+.DS_Store
+
+# VS Code files
+.vscode/
+
+# Logs
+*.log
